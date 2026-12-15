@@ -1,0 +1,7 @@
+# 테스트용: 보라색 디자인 미리보기 전용 워커.
+# 실제 사이트(danmalgi-pick 워커)와 별개이고, 통계 데이터베이스(allcare_stats)와 매일 예약 작업은 연결하지 않는다.
+# 배포: npx wrangler deploy --no-bundle -c wrangler.purple.toml
+name = "danmalgi-pick-purple"
+main = "danmalgi-pick_worker.js"
+compatibility_date = "2024-09-23"
+workers_dev = true
